@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Renova</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- Swiper -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+
+</head>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<body>
+
+<!-- HEADER -->
+<header class="header">
+    <img src="img/logo.png" class="logo">
+
+    <div class="whats-top">
+        <span>💬</span>
+        <p>Fale conosco<br>no WhatsApp</p>
+    </div>
+</header>
+
+<!-- BUSCA -->
+<div class="search-box">
+    <input type="text" placeholder="Busque o que você está procurando...">
+</div>
+
+<!-- CARROSSEL PRINCIPAL -->
+<div class="swiper banner-swiper">
+    <div class="swiper-wrapper">
+
+        <div class="swiper-slide">
+            <img src="img/banner1.png">
+        </div>
+
+        <div class="swiper-slide">
+            <img src="img/banner2.png">
+        </div>
+
+        <div class="swiper-slide">
+            <img src="img/banner3.png">
+        </div>
+
+        <div class="swiper-slide">
+            <img src="img/banner4.png">
+        </div>
+
+    </div>
+
+    <!-- setas -->
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+
+    <!-- bolinhas -->
+    <div class="swiper-pagination"></div>
+</div>
+
+<!-- BOTÃO WHATSAPP -->
+<a href="https://wa.me/5511999999999" class="whatsapp-float" target="_blank">
+    <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<script>
+new Swiper('.banner-swiper', {
+    loop: true,
+    autoplay: {
+        delay: 3000,
+    },
+    pagination: {
+        el: '.swiper-pagination',
+        clickable: true,
+    },
+    navigation: {
+        nextEl: '.swiper-button-next',
+        prevEl: '.swiper-button-prev',
+    }
+});
+</script>
+
+</body>
+</html>
