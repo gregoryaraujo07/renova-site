@@ -12,6 +12,8 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
 
 </head>
+<meta http-equiv="Content-Security-Policy" 
+content="default-src 'self' https:; img-src 'self' https: data:; script-src 'self' https: 'unsafe-inline'; style-src 'self' https: 'unsafe-inline';">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 <body>
 
@@ -19,10 +21,10 @@
 <header class="header">
     <img src="img/logo.png" class="logo">
 
-    <div class="whats-top">
-        <span>💬</span>
-        <p>Fale conosco<br>no WhatsApp</p>
-    </div>
+   <a href="https://wa.me/5511999999999" class="whats-top" target="_blank">
+    <i class="fa-brands fa-whatsapp"></i>
+    <p>Fale conosco<br>no WhatsApp</p>
+</a>
 </header>
 
 <!-- BUSCA -->
